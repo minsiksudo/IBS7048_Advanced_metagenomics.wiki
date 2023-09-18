@@ -1,0 +1,1 @@
+[Lecture material](https://www.dropbox.com/scl/fi/y6ahc1adgi9oznekmceps/LEC_20230913_MGK_OTUs_ASVs.pptx?rlkey=qa5s7uekxjdf4v74cytd843q4&dl=0) of this week includes the difference between ASVs and OTUs.
