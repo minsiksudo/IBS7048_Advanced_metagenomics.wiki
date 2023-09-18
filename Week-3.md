@@ -1,0 +1,1 @@
+Today, we are going to follow how-to QC the sequencing data using RStudio and DADA2, and will learn about the initial steps required for annotating taxa. The whole procedure will follow the famous [DADA2 pipeline](https://benjjneb.github.io/dada2/tutorial.html) written by Ben Callahan at NCSU.
