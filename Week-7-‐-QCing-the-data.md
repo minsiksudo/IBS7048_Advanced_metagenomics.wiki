@@ -1,0 +1,1 @@
+This [lecture material](https://www.dropbox.com/scl/fi/8zfrwx49cfuqubpglacwp/LEC_20231011_MGK_taxonomic_table_QC.pptx?rlkey=gvzwyef2fns9oa1fo5d0wmnp6&dl=0) contains the limitations of current sequencing technology, QC steps necessary before actually analyzing the metagenomic sequencing data. 
